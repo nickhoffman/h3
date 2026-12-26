@@ -18,7 +18,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/8-bit-forest-theme
 - Downloaded from: https://github.com/zuujis-cc0/opengameart-music-72 (SHA-256 matched)
 - Licence: CC0 1.0
-- Licence check: Also seen independently in search results; the source page itself was not opened.
+- Licence check: The user confirmed CC0 on 2026-12-26.
 - Changes: trimmed 83.4 ms of silence at the start and 49.9 ms at the end (body = 256 beats at the measured 90 BPM); added 0.2 s wrapped audio at each end (end copied before the start, start copied after the end); encoded to Ogg Vorbis and MP3 (libsndfile 1.2.2)
 - Original SHA-256: 153832c278e7afa6849487a36e341e0363f318386403297f76b3a0590dd2fb28 (the file as downloaded, kept outside git as forest.wav)
 
@@ -28,7 +28,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/desert-theme-8bit-chiptune-theme
 - Downloaded from: https://github.com/zuujis-cc0/opengameart-music-48 (SHA-256 matched)
 - Licence: CC0 1.0
-- Licence check: Also seen independently in search results; the source page itself was not opened.
+- Licence check: The user confirmed CC0 on 2026-12-26.
 - Changes: added 0.2 s wrapped audio at each end (end copied before the start, start copied after the end); encoded to Ogg Vorbis and MP3 (libsndfile 1.2.2)
 - Original SHA-256: d80c8e08fa959f61bc340df288c030b4888d834a21e9ae50a7ed81525cd1ab79 (the file as downloaded, kept outside git as desert.wav)
 
@@ -41,6 +41,16 @@ The original downloads are not in this repository; each entry records the origin
 - Licence check: The user confirmed CC0 on 2026-12-25.
 - Changes: added 0.2 s wrapped audio at each end (end copied before the start, start copied after the end); encoded to Ogg Vorbis and MP3 (libsndfile 1.2.2)
 - Original SHA-256: 5d7f71c828364ab5d74d011b2b0c7042fd418b3cfb722c2c7addd9f8f44694cb (the file as downloaded, kept outside git)
+
+## cave.ogg, cave.mp3
+- Original: "8-Bit Cave Loop", file 8BitCave.wav
+- Author: Wolfgang_
+- Source: https://opengameart.org/content/8-bit-cave-loop
+- Downloaded from: https://github.com/zuujis-cc0/opengameart-music-67 (SHA-256 matched)
+- Licence: CC0 1.0
+- Licence check: The user confirmed CC0 on 2026-12-26.
+- Changes: stereo with identical channels stored as mono; trimmed 1 silent sample at the start and 64 (1.5 ms) at the end; added 0.2 s wrapped audio at each end (end copied before the start, start copied after the end); encoded to Ogg Vorbis and MP3 (libsndfile 1.2.2)
+- Original SHA-256: 62d699b0ca1810d3c503a7837efd726db052bbeb5de03c54df49dba377e26c1d (the file as downloaded, kept outside git)
 
 ## level_complete.ogg, level_complete.mp3
 - Original: "Stage Clear Short (Jingle)", file Stage Clear Short (Jingle).ogg

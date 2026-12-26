@@ -8,7 +8,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 65468e16e37595738de4524bca29a79688a1d795007d85eeb37ae6714902e57f (the file as downloaded, kept outside git as jump.wav)
 
@@ -18,7 +18,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/swishes-sound-pack
 - Downloaded from: GitHub mirror seyedpouramir/alvana-audio, which re-levelled it
 - Licence: CC0 1.0
-- Licence check: Mirror only (the mirror's credits file). The original page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: stereo mixed to mono (channel average); 1.8 ms leading near-silence trimmed; resampled 48000 to 44100 Hz (soxr VHQ)
 - Original SHA-256: 725b78ee04c9efeee327a44ca08d1bf53bd5effdbe88919d5f6547fcb44a375a (the file as downloaded, kept outside git as flap.wav)
 
@@ -28,7 +28,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 24ce5f5d7b0b3ea0f333e83672032203f053b90addf4ef41f22c07841766740d (the file as downloaded, kept outside git as landing.wav)
 
@@ -38,7 +38,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: cut after the fourth beep, at 0.371 s (quiet tail removed); 5 ms fade out
 - Original SHA-256: 588993839a7fd772f36a5d56ca3ea10e4c6957f56200457193676d8a5cee52bb (the file as downloaded, kept outside git as low_stamina.wav)
 
@@ -48,7 +48,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 9dd9051f33e4e3e92ca57b7d15f41fcc7607e64989dba5fe8d4376d34d13361d (the file as downloaded, kept outside git as tired.wav)
 
@@ -58,7 +58,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 3a485537ac7232e2a097744562bdd4779aa88e9f4e836165e7986db3687aad67 (the file as downloaded, kept outside git as hurt.wav)
 
@@ -68,7 +68,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: f66509a79af67f2cc3efd3c524d54809c2be2235bf27562e5d6fd0542c2fcad3 (the file as downloaded, kept outside git as checkpoint.wav)
 
@@ -78,7 +78,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 14e1dff8518ff2e9de8e03c7971a98d30812b012ae54cd24456bb1f682b04708 (the file as downloaded, kept outside git as owlet_rescue.wav)
 
@@ -88,7 +88,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 3657bac0f62b5ccc0842fb22ec515e23c0c30878b76126fb56822198742a6471 (the file as downloaded, kept outside git as squash.wav)
 
@@ -119,7 +119,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only (the INFO.txt in the downloaded copy releases the set under CC0). The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: ce523083a28ab4eb9a0c50fa365b40be77bf9a7c0d8ab53640b822d0a95eff4f (the file as downloaded, kept outside git as scorpion_warning.wav)
 
@@ -129,7 +129,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: f09da184f5a375fccfab4e7229fc40dc8aec46dc054f5bb301a1e86e3c2c6223 (the file as downloaded, kept outside git as scorpion_fall.wav)
 
@@ -139,7 +139,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 44cabfa1852bd1ab62fcfabfbaf1733885443ae9f1c794c0fdbb1c08a431a0c6 (the file as downloaded, kept outside git as scorpion_land.wav)
 
@@ -159,7 +159,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/swishes-sound-pack
 - Downloaded from: GitHub mirror seyedpouramir/alvana-audio, which re-levelled it
 - Licence: CC0 1.0
-- Licence check: Mirror only (the mirror's credits file). The original page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: stereo mixed to mono (channel average); 2.5 ms leading near-silence trimmed; resampled 48000 to 44100 Hz (soxr VHQ)
 - Original SHA-256: 205d94bf290131a2d46611d1334be93440b18251ee4664f37f8b5a0ee6b46e32 (the file as downloaded, kept outside git)
 
@@ -169,7 +169,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 01d7c9e89b249ad1e99ba5ab4da85534c3afd34f939bda87005eb23b27e4aa63 (the file as downloaded, kept outside git as sfx_sounds_button5.wav)
 
@@ -179,7 +179,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 93b3d0cf28c21c2fdf7376f4b04cfe17047b263e73710c8a805578371ade7452 (the file as downloaded, kept outside git as sfx_sounds_impact12.wav)
 
@@ -189,7 +189,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: ea3e1b1012b60742f692daeaea0d0417c15bd50bf21ec2b39951f30e005e3d8d (the file as downloaded, kept outside git as sfx_exp_cluster4.wav)
 
@@ -199,7 +199,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 3b65d806195db0dd80fc36e03f950864d91302bc2d477981e9686d6b1b826131 (the file as downloaded, kept outside git as menu_move.wav)
 
@@ -209,7 +209,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: a739f6c39b90ba2551d5fd81d8bc2b1cd9b72b3cc1e35d76fc7e2ef6f7e6f392 (the file as downloaded, kept outside git as menu_select.wav)
 
@@ -219,7 +219,7 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: 4411c3f7d10a5aa8d3b0c3b34f594a749051942f7ecfb0a0c302a9a287b23850 (the file as downloaded, kept outside git as pause.wav)
 
@@ -229,6 +229,6 @@ The original downloads are not in this repository; each entry records the origin
 - Source: https://opengameart.org/content/512-sound-effects-8-bit-style
 - Downloaded from: GitHub mirror skillmoph/academe-play-assets
 - Licence: CC0 1.0
-- Licence check: Mirror only. The source page was not opened.
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: d3cbe3fcd20ffb777c4fffa8a8e1f558657fb9a9c15d764718360c1fb0268dfb (the file as downloaded, kept outside git as restart.wav)
