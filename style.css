@@ -1,0 +1,46 @@
+html,
+body,
+#app,
+#game-container {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  overflow: hidden;
+  background: #0b0908;
+}
+
+#app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game-container {
+  position: relative;
+  overflow: hidden;
+  background: #0b0908;
+  /* Touches belong to the game: no scrolling, zooming, text selection or long-press menu. */
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+canvas {
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Fullscreen on #app: keep the letterbox dark. */
+#app:fullscreen {
+  background: #0b0908;
+}
