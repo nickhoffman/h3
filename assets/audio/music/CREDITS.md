@@ -52,6 +52,16 @@ The original downloads are not in this repository; each entry records the origin
 - Changes: stereo with identical channels stored as mono; trimmed 1 silent sample at the start and 64 (1.5 ms) at the end; added 0.2 s wrapped audio at each end (end copied before the start, start copied after the end); encoded to Ogg Vorbis and MP3 (libsndfile 1.2.2)
 - Original SHA-256: 62d699b0ca1810d3c503a7837efd726db052bbeb5de03c54df49dba377e26c1d (the file as downloaded, kept outside git)
 
+## lava.ogg, lava.mp3
+- Original: "8 - bit Cave Loop", file CaveLoop.wav
+- Author: Frenchyboy
+- Source: https://opengameart.org/content/8-bit-cave-loop-0
+- Downloaded from: https://github.com/zuujis-cc0/opengameart-music-62 (SHA-256 matched)
+- Licence: CC0 1.0
+- Licence check: The user confirmed CC0 on 2026-12-26.
+- Changes: added 0.2 s wrapped audio at each end (end copied before the start, start copied after the end); encoded to Ogg Vorbis and MP3 (libsndfile 1.2.2)
+- Original SHA-256: d8f7e9038e595718101a2eb0096d49cc8f4a201aaa82365d1da802b80954ff7e (the file as downloaded, kept outside git)
+
 ## level_complete.ogg, level_complete.mp3
 - Original: "Stage Clear Short (Jingle)", file Stage Clear Short (Jingle).ogg
 - Author: MintoDog

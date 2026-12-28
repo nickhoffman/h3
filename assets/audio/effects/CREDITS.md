@@ -232,3 +232,33 @@ The original downloads are not in this repository; each entry records the origin
 - Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: renamed only (byte-identical)
 - Original SHA-256: d3cbe3fcd20ffb777c4fffa8a8e1f558657fb9a9c15d764718360c1fb0268dfb (the file as downloaded, kept outside git as restart.wav)
+
+## lavaRise.wav
+- Original: sfx_sound_mechanicalnoise1.wav (The Essential Retro Video Game Sound Effects Collection, 512 sounds)
+- Author: Juhani Junkala
+- Source: https://opengameart.org/content/512-sound-effects-8-bit-style
+- Downloaded from: GitHub mirror skillmoph/academe-play-assets
+- Licence: CC0 1.0
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
+- Changes: cut 0.00-0.40 s; 30 ms fade in, 60 ms fade out; peak kept at -6 dBFS
+- Original SHA-256: 7a4296137f3ce68218e91203874f926a80809fb56ea734feb1bc9382ce5a5d1e (the file as downloaded, kept outside git as General Sounds__Weird Sounds__sfx_sound_mechanicalnoise1.wav)
+
+## jetWarning.wav
+- Original: sfx_sound_noise.wav (The Essential Retro Video Game Sound Effects Collection, 512 sounds)
+- Author: Juhani Junkala
+- Source: https://opengameart.org/content/512-sound-effects-8-bit-style
+- Downloaded from: GitHub mirror skillmoph/academe-play-assets
+- Licence: CC0 1.0
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
+- Changes: cut 0.00-0.24 s; 10 ms fade in, 50 ms fade out; level raised 3.0 dB to a -6 dBFS peak
+- Original SHA-256: 886487d20622ca1535119c35e60d80e8e375e90119ab41b946bb3bc0012fb19e (the file as downloaded, kept outside git as General Sounds__Weird Sounds__sfx_sound_noise.wav)
+
+## floodStart.wav
+- Original: sfx_exp_long4.wav (The Essential Retro Video Game Sound Effects Collection, 512 sounds)
+- Author: Juhani Junkala
+- Source: https://opengameart.org/content/512-sound-effects-8-bit-style
+- Downloaded from: GitHub mirror skillmoph/academe-play-assets
+- Licence: CC0 1.0
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
+- Changes: cut 0.00-0.90 s; 3 ms fade in, 250 ms fade out; peak kept at -6 dBFS
+- Original SHA-256: fd15432443539a9a7b8c7a12013969a9959355616501f45271f79eaf4689d21d (the file as downloaded, kept outside git as Explosions__Long__sfx_exp_long4.wav)

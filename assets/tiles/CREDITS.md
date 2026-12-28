@@ -28,6 +28,14 @@
 - **Files used:** byte-identical copies of `art/pixel_platformer_tiles/snow/snow_tiles.png` (16x16 tiles, 192x224) and `art/pixel_platformer_tiles/crystal/crystal_tiles.png` (16x16 tiles, 192x208; only its one-way platform is drawn, as ice).
 - **Licence:** as for the forest tiles above.
 
+## Lava tiles
+
+- **Pack:** Pixel Platformer Tilesets
+- **Author:** GamerDoog
+- **Source URL:** https://clonewards.itch.io/pixel-platformer-tilesets
+- **File used:** `lava_tiles.png`, a byte-identical copy of `art/pixel_platformer_tiles/lava/lava_tiles.png` (16x16 tiles, 192x208).
+- **Licence:** as for the forest tiles above.
+
 ## Castle tiles
 
 - **Pack:** Pixel Platformer Tilesets

@@ -36,4 +36,20 @@
 - **Files used:** byte-identical copies from `art/pixel_platformer_tiles/crystal/props/`: `crystal_cluster.png` (32x32), `crystal_pink.png` (32x32), `glow_mushroom.png` (16x16), `small_crystals.png` (16x16) and `stalactite.png` (16x16).
 - **Licence:** as for the forest trees above.
 
+## Lava cave props
+
+- **Pack:** Pixel Platformer Tilesets
+- **Author:** GamerDoog
+- **Source URL:** https://clonewards.itch.io/pixel-platformer-tilesets
+- **Files used:** byte-identical copies from `art/pixel_platformer_tiles/lava/props/`: `lava_rock.png` (32x16), `ember_plant.png` (16x16) and `charred_bones.png` (16x16).
+- **Licence:** as for the forest trees above.
+
+## Burrow door
+
+- **Pack:** Pixel Platformer Tilesets
+- **Author:** GamerDoog
+- **Source URL:** https://clonewards.itch.io/pixel-platformer-tilesets
+- **File used:** `door.png` (32x32), a byte-identical copy of `art/pixel_platformer_tiles/common/props/door.png`. It is the burrow in the ending.
+- **Licence:** as for the forest trees above.
+
 Tiles by GamerDoog.
