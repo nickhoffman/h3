@@ -262,3 +262,23 @@ The original downloads are not in this repository; each entry records the origin
 - Licence check: The user confirmed on 2026-12-26 that the source page says CC0.
 - Changes: cut 0.00-0.90 s; 3 ms fade in, 250 ms fade out; peak kept at -6 dBFS
 - Original SHA-256: fd15432443539a9a7b8c7a12013969a9959355616501f45271f79eaf4689d21d (the file as downloaded, kept outside git as Explosions__Long__sfx_exp_long4.wav)
+
+## coin.wav
+- Original: sfx_coin_single4.wav (The Essential Retro Video Game Sound Effects Collection, 512 sounds)
+- Author: Juhani Junkala
+- Source: https://opengameart.org/content/512-sound-effects-8-bit-style
+- Downloaded from: the same pack copy as the entries above (GitHub mirror skillmoph/academe-play-assets); taken from `junkala-sfx/` in the World 5 sources folder, outside git
+- Licence: CC0 1.0
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0. The pack's own INFO.txt says the same.
+- Changes: renamed only (byte-identical)
+- Original SHA-256: 0aba920ac44df44df7ca6960c1d0e20f0635336edf5edc26348ae4f0dd18f689 (the file as downloaded, kept outside git as General Sounds__Coins__sfx_coin_single4.wav)
+
+## gem.wav
+- Original: sfx_coin_double7.wav (The Essential Retro Video Game Sound Effects Collection, 512 sounds)
+- Author: Juhani Junkala
+- Source: https://opengameart.org/content/512-sound-effects-8-bit-style
+- Downloaded from: the same pack copy as the entries above (GitHub mirror skillmoph/academe-play-assets); taken from `junkala-sfx/` in the World 5 sources folder, outside git
+- Licence: CC0 1.0
+- Licence check: The user confirmed on 2026-12-26 that the source page says CC0. The pack's own INFO.txt says the same.
+- Changes: renamed only (byte-identical)
+- Original SHA-256: b8204d2345383d86db803afa3f2481d50614a1c902045776c94c88b9ca9c1c85 (the file as downloaded, kept outside git as General Sounds__Coins__sfx_coin_double7.wav)
