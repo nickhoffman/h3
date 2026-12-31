@@ -27,7 +27,6 @@
 - **Author:** Fleuff Studios.
 - **Source:** https://fleuffstudios.itch.io/wild-animals-pixel-art-attack
 - **Licence:** the pack's `LICENSE.txt` (kept in `art/wild_animals/`). Personal and commercial use and editing are allowed. Do not resell or redistribute the sprites as an asset pack or in any extractable form. No NFTs and no AI training. Credit is optional: "Art by Fleuff Studios".
-- **Frames used:** frame 0 of the `idle` animation of the rhino, eagle, snake and scorpion, copied unscaled and unedited to `wild_animals/` (`rhino_idle_0.png`, `eagle_idle_0.png`, `snake_idle_0.png`, `scorpion_idle_0.png`). They are static images in the dev-only `sizes` level.
 - **Atlases:** the scorpion (idle, walk, attack; 18x17) and the bald eagle (idle, fly, attack; 36x34), from the `frames_x1/` folders, packed into `scorpion.png` / `scorpion.json` and `eagle.png` / `eagle.json` by `scripts/pack-sprite-atlas.mjs`, unscaled and unedited. 22 frames each. No animal uses them in a level yet.
 - **Bear atlas:** idle, walk, run and attack (26 frames, 50x28) from the `frames_x1/` folders, packed into `bear.png` / `bear.json`, unscaled and unedited.
 - See `art/wild_animals/SOURCE.md`.
